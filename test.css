@@ -1,0 +1,10 @@
+.hero {
+  background-image: linear-gradient(90deg, #17251cf2, #17251cbd 39%, #17251c26 100%), url('assets/test/2026-12-03/feature.jpg');
+}
+.story-graphic img { display: block; width: 100%; height: auto; border-radius: .35rem; }
+.chapter > .timeline + *, .chapter > .estate-history + *, .chapter > .story-graphic + * {
+  margin-top: clamp(2rem, 5vw, 4rem);
+}
+@media (max-width: 48rem) {
+  .hero { background-image: linear-gradient(90deg, #17251ce8, #17251c80), url('assets/test/2026-12-03/feature.jpg'); }
+}
