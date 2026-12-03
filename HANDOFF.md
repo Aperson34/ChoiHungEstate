@@ -1,5 +1,9 @@
 # Choi Hung Estate website handoff
 
+## Latest phase-graphic placement — December 3, 2026
+
+On `index.html`, `#redevelopment-graphic` now sits between `#text-a2` (ending “In August 2026…”) and `#text-4b` (starting “The government’s press release…”), as requested. The graphic, caption and article wording are unchanged; this placement overrides the earlier Doc order.
+
 ## Latest gallery placement — December 3, 2026
 
 On `index.html`, the user moved the **Neighborhood** gallery to `#neighborhood-photos`, immediately after the complete “What is next?” section and before Sources. Its five photos, captions, counters and controls are unchanged. The Mei Tung orbit and Juxtapose stay in `#closing-media` before closing. This placement overrides the earlier Doc ordering for that gallery.
