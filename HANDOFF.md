@@ -1,5 +1,9 @@
 # Choi Hung Estate website handoff
 
+## Latest gallery placement — December 3, 2026
+
+On `index.html`, the user moved the **Neighborhood** gallery to `#neighborhood-photos`, immediately after the complete “What is next?” section and before Sources. Its five photos, captions, counters and controls are unchanged. The Mei Tung orbit and Juxtapose stay in `#closing-media` before closing. This placement overrides the earlier Doc ordering for that gallery.
+
 ## Main page promotion — December 3, 2026
 
 At the user’s request, the approved `test.html` now replaces `index.html` byte for byte, and `test.html` is removed. Future updates target **index.html** at https://aperson34.github.io/ChoiHungEstate/. The **New order of text** tab remains authoritative. Keep the supporting `test.css` and `assets/test/2026-12-03/` paths: the main page uses them. The gallery title is **Neighborhood**, as requested after the refresh. All earlier instructions to preserve the former main page or edit a separate test page are superseded.
