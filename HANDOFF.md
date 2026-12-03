@@ -1,5 +1,9 @@
 # Choi Hung Estate website handoff
 
+## Main page promotion — December 3, 2026
+
+At the user’s request, the approved `test.html` now replaces `index.html` byte for byte, and `test.html` is removed. Future updates target **index.html** at https://aperson34.github.io/ChoiHungEstate/. The **New order of text** tab remains authoritative. Keep the supporting `test.css` and `assets/test/2026-12-03/` paths: the main page uses them. The gallery title is **Neighborhood**, as requested after the refresh. All earlier instructions to preserve the former main page or edit a separate test page are superseded.
+
 ## Current test-page snapshot — December 3, 2026
 
 The user now explicitly selects **New order of text** (`t.3fb3edmd7sdc`) in the [Google Doc](https://docs.google.com/document/d/1TsQz5fTUZN3u8hMgXT9FElLKBDvgINVNTMwRtC6axdA/edit) as the authoritative source for `test.html`, replacing the earlier Text draft instruction for this page. Its headline, subtitle, six chapter headings, three media headings, orbit overview tagline, 44 article paragraphs, four phase summaries and 11 source links are applied verbatim. Editorial labels such as “Text A” and title-size notes are not page copy. The finished social-worker copy replaces the old placeholder; the obsolete staff video placeholder is omitted because the new order supplies no slot for it. The closing follows the current source (it no longer has the former trailing “b”). No grammar corrections were applied.
