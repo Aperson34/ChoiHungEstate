@@ -1,5 +1,13 @@
 # Choi Hung Estate website handoff
 
+## Latest Doc amendments — December 3, 2026
+
+`index.html` now shows the source byline **Author: Joey Mak, Natalie Mo, Zoe Lam** directly below the headline on the feature image. Article copy is refreshed verbatim from **New order of text**; the association is now named Choi Hung Social Service Association (Choi Hung SSA) in the community paragraph and Choi Hung SSA in Kan’s introduction. All 44 paragraphs and 11 links match that tab.
+
+The updated **photo gallery captions** tab supplies all 15 photo captions with “(Photo by Zoe Lam)”, the graphic caption with “(Graphic by Joey Mak)”, and three interview captions (Mak, Kan and Lee) with “(Video by Natalie Mo)”. The interview captions appear below their corresponding players, explicitly superseding the earlier no-video-captions request. The orbit titles/taglines remain above their players. Byline and video-caption styles are in `test.css?v=2`.
+
+The user-approved graphic and Neighborhood gallery placements remain intact. Images, embeds, canvas and gallery controls are unchanged. Source fidelity, caption mapping, byline placement, structure/media preservation, gallery counters/controls and desktop/mobile fit are checked locally; live third-party playback is not part of these content checks.
+
 ## Latest phase-graphic placement — December 3, 2026
 
 On `index.html`, `#redevelopment-graphic` now sits between `#text-a2` (ending “In August 2026…”) and `#text-4b` (starting “The government’s press release…”), as requested. The graphic, caption and article wording are unchanged; this placement overrides the earlier Doc order.
